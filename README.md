@@ -1,1 +1,1 @@
-# pace-lab
+# GitHub Course: pace-lab
